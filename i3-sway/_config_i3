@@ -286,18 +286,12 @@ for_window [$prop="Yad"] floating enable
 for_window [$prop="showmethekey-gtk" title="Show Me The Key"] floating enable
 #for_window [$prop="showmethekey-gtk" title="Floating Window - Show Me The Key"] floating enable
 #for_window [$prop="showmethekey-gtk" title="Floating Window - Show Me The Key"] sticky enable
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] floating enable
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] move position center
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] move scratchpad
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] border pixel 5
-#exec --no-startup-id brave-beta --app=https://web.whatsapp.com
-#bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh web.whatsapp.com 0.6 0.9"
-for_window [$prop="^wasistlos$"] floating enable
-for_window [$prop="^wasistlos$"] move position center
-for_window [$prop="^wasistlos$"] move scratchpad
-for_window [$prop="^wasistlos$"] border pixel 5
-exec --no-startup-id wasistlos
-bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh wasistlos 0.6 0.9"
+for_window [$prop="^com.ktechpit.whatsie$"] floating enable
+for_window [$prop="^com.ktechpit.whatsie$"] move position center
+for_window [$prop="^com.ktechpit.whatsie$"] move scratchpad
+for_window [$prop="^com.ktechpit.whatsie$"] border pixel 5
+exec --no-startup-id whatsie
+bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh com.ktechpit.whatsie 0.6 0.9"
 for_window [$prop="^Brave-browser-beta$" instance="^music.youtube.com$"] floating enable
 for_window [$prop="^Brave-browser-beta$" instance="^music.youtube.com$"] move position center
 for_window [$prop="^Brave-browser-beta$" instance="^music.youtube.com$"] move scratchpad

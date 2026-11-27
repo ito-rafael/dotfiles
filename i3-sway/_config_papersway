@@ -374,23 +374,14 @@ for_window [$prop="^eu.betterbird.Betterbird$"] border pixel 5
 for_window [$prop="^eu.betterbird.Betterbird$"] move scratchpad
 exec --no-startup-id bash -c 'betterbird & while ! swaymsg -t get_tree | grep -q "eu.betterbird.Betterbird"; do sleep 0.5; done; sleep 0.5; swaymsg "[app_id=\"^eu.betterbird.Betterbird$\"] move scratchpad"'
 bindsym $alt+$mod+r exec "$SCRIPT_PATH/show-or-launch.sh eu.betterbird.Betterbird 0.99 0.965"
-#for_window [$prop="^brave-web.whatsapp.com__-Default$"] {
-#    floating enable
-#    move position center
-#    move scratchpad
-#    border pixel 5
-#}
-##exec distrobox-enter -n brave-origin -- brave-origin --skip-origin-startup-dialog --app=https://web.whatsapp.com
-#exec "$SCRIPT_PATH/pwa-launcher.sh whatsapp"
-#bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh brave-web.whatsapp.com__-Default 0.6 0.9"
-for_window [$prop="^wasistlos$"] {
+for_window [$prop="^com.ktechpit.whatsie$"] {
     floating enable
     move position center
     move scratchpad
     border pixel 5
 }
-exec --no-startup-id wasistlos
-bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh wasistlos 0.6 0.9"
+exec --no-startup-id whatsie
+bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh com.ktechpit.whatsie 0.6 0.9"
 for_window [$prop="^brave-music.youtube.com__-Default$"] {
     floating enable
     move position center

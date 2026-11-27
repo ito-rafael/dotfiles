@@ -1686,29 +1686,29 @@ bindsym $alt+$mod+d exec "$SCRIPT_PATH/show-or-launch.sh io.github.amit9838.mous
 #+end_src
 ** WhatsApp Web (on Brave Beta)
 *** i3
-#+begin_src conf :noweb-ref post-i3
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] floating enable
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] move position center
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] move scratchpad
-#for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] border pixel 5
-#exec --no-startup-id brave-beta --app=https://web.whatsapp.com
-#bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh web.whatsapp.com 0.6 0.9"
+#+begin_src conf :noweb-ref post-i3 :tangle no
+for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] floating enable
+for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] move position center
+for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] move scratchpad
+for_window [$prop="^Brave-browser-beta$" instance="^web.whatsapp.com$"] border pixel 5
+exec --no-startup-id brave-beta --app=https://web.whatsapp.com
+bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh web.whatsapp.com 0.6 0.9"
 #+end_src
 *** Sway
-#+begin_src conf :noweb-ref post-sway
-#for_window [$prop="^brave-web.whatsapp.com__-Default$"] {
-#    floating enable
-#    move position center
-#    move scratchpad
-#    border pixel 5
-#}
-##exec distrobox-enter -n brave-origin -- brave-origin --skip-origin-startup-dialog --app=https://web.whatsapp.com
-#exec "$SCRIPT_PATH/pwa-launcher.sh whatsapp"
-#bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh brave-web.whatsapp.com__-Default 0.6 0.9"
+#+begin_src conf :noweb-ref post-sway :tangle no
+for_window [$prop="^brave-web.whatsapp.com__-Default$"] {
+    floating enable
+    move position center
+    move scratchpad
+    border pixel 5
+}
+#exec distrobox-enter -n brave-origin -- brave-origin --skip-origin-startup-dialog --app=https://web.whatsapp.com
+exec "$SCRIPT_PATH/pwa-launcher.sh whatsapp"
+bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh brave-web.whatsapp.com__-Default 0.6 0.9"
 #+end_src
 ** WhatsApp (WasIstLos)
 *** i3
-#+begin_src conf :noweb-ref post-i3
+#+begin_src conf :noweb-ref post-i3 :tangle no
 for_window [$prop="^wasistlos$"] floating enable
 for_window [$prop="^wasistlos$"] move position center
 for_window [$prop="^wasistlos$"] move scratchpad
@@ -1717,7 +1717,7 @@ exec --no-startup-id wasistlos
 bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh wasistlos 0.6 0.9"
 #+end_src
 *** Sway
-#+begin_src conf :noweb-ref post-sway
+#+begin_src conf :noweb-ref post-sway :tangle no
 for_window [$prop="^wasistlos$"] {
     floating enable
     move position center
@@ -1726,6 +1726,27 @@ for_window [$prop="^wasistlos$"] {
 }
 exec --no-startup-id wasistlos
 bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh wasistlos 0.6 0.9"
+#+end_src
+** WhatsApp (Whatsie)
+*** i3
+#+begin_src conf :noweb-ref post-i3
+for_window [$prop="^com.ktechpit.whatsie$"] floating enable
+for_window [$prop="^com.ktechpit.whatsie$"] move position center
+for_window [$prop="^com.ktechpit.whatsie$"] move scratchpad
+for_window [$prop="^com.ktechpit.whatsie$"] border pixel 5
+exec --no-startup-id whatsie
+bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh com.ktechpit.whatsie 0.6 0.9"
+#+end_src
+*** Sway
+#+begin_src conf :noweb-ref post-sway
+for_window [$prop="^com.ktechpit.whatsie$"] {
+    floating enable
+    move position center
+    move scratchpad
+    border pixel 5
+}
+exec --no-startup-id whatsie
+bindsym $mod+t exec "$SCRIPT_PATH/show-or-launch.sh com.ktechpit.whatsie 0.6 0.9"
 #+end_src
 ** YouTube Music (on Brave Beta)
 *** i3
